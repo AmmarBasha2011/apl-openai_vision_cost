@@ -1,20 +1,20 @@
 {
-  "name": "openai_vision_cost",
-  "package": "openai-vision-cost",
-  "version": "1.0.0",
-  "title": "مكتبة openai_vision_cost — مكتبة openai_vision_cost للغة APL للغة APL",
-  "description": "مكتبة openai_vision_cost للغة APL. كلمات عربية للغة APL تلف حزمة openai_vision_cost.",
-  "entry": "openai_vision_cost_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openai-vision-cost"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openai_vision_cost"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openai_vision_cost"
+ "name": "openai_vision_cost",
+ "package": "openai-vision-cost",
+ "version": "1.0.0",
+ "title": "مكتبة openai_vision_cost للغة APL",
+ "description": "مكتبة openai_vision_cost للغة APL. كلمات عربية للغة APL تلف حزمة openai_vision_cost.",
+ "entry": "openai_vision_cost_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openai-vision-cost"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openai_vision_cost"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openai_vision_cost"
 }
