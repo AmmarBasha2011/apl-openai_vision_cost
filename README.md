@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة openai_vision_cost للغة APL
 
 مكتبة openai_vision_cost للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openai_vision_cost`.
